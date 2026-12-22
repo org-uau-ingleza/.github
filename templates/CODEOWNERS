@@ -1,0 +1,9 @@
+# Copie este arquivo para .github/CODEOWNERS em cada repositório.
+# A última regra que casar com o arquivo é a que vale.
+
+# Dono padrão de todo o repositório
+* @org-uau-ingleza/reviewers
+
+# Workflows, CI/CD e infraestrutura ficam com o time de plataforma
+/.github/ @org-uau-ingleza/platform
+/infra/ @org-uau-ingleza/platform
